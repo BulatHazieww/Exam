@@ -1,0 +1,39 @@
+{
+    "Количество заказов по каждому статусу": {
+        "Pending": 2,
+        "Shipped": 2,
+        "Delivered": 11,
+        "Canceled": 3,
+        "Refunded": 2
+    },
+    "Выручка по городам": {
+        "Berlin": 766.0,
+        "London": 495.0,
+        "Lisbon": 426.5,
+        "Vienna": 355.5,
+        "Amsterdam": 255.0,
+        "Prague": 110.5
+    },
+    "Самый популярный продукт": {
+        "product": "Wireless Mouse",
+        "category": "Accessories",
+        "quantity": 7
+    },
+    "Топ-3 покупателя": [
+        {
+            "customer_name": "Burt",
+            "city": "Berlin",
+            "total_spent": 766.0
+        },
+        {
+            "customer_name": "Shelby",
+            "city": "London",
+            "total_spent": 495.0
+        },
+        {
+            "customer_name": "Marty",
+            "city": "Lisbon",
+            "total_spent": 305.0
+        }
+    ]
+}
